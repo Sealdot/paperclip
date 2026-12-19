@@ -285,7 +285,7 @@ describeEmbeddedPostgres("issue blocker attention", () => {
     expect(parent?.blockerAttention).toMatchObject({
       state: "needs_attention",
       reason: "attention_required",
-      terminalBlockerIssueId: parentId,
+      terminalBlockerIssueId: null,
     });
   });
 
